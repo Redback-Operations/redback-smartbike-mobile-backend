@@ -42,3 +42,16 @@ Pull requests that fail `mise run lint` can't pass CI.
   `mise generate git-pre-commit --write --task=lint`
 - Run `git config blame.ignoreRevsFile .git-blame-ignore-revs` once so `git blame` skips
   mass-reformat commits.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. In short:
+
+- **Fork-and-branch:** work on `<type>/<name>` branches (e.g. `feat/workout-history`) in your
+  fork, push to your fork (`origin`), and open PRs against upstream `main`.
+- **Stay in sync:** after any PR is merged, update your local `main` from upstream and rebase
+  your feature branch onto it before pushing again.
+- **Environments:** `main` (integration) → `staging` (UAT) → `prod` (deployed). After a sprint
+  or release candidate, `main` is promoted to `staging`, then to `prod`, via merge-commit PRs.
+- **The repo must always have at least one collaborator with the `Maintain` role.** Only
+  Maintainers can merge into `staging` and `prod`, so without one, nothing can be promoted.

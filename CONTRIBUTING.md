@@ -161,7 +161,7 @@ merged until all three pass.
 After a sprint, or whenever `main` reaches a release candidate, it is promoted through the
 environments:
 
-```
+```text
 main ──PR──▶ staging (UAT) ──PR──▶ prod (deployed)
 ```
 
